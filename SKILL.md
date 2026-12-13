@@ -26,6 +26,12 @@
 
 - Use [Scheduling](/opt/muse/skills/scheduling/SKILL.md) to record a confirmed call, and [Home Search](/opt/muse/skills/home-search/SKILL.md) when the financing is part of choosing a property.
 
+## House adaptation — how lugas works
+
+- Every rate, APR and fee in a comparison must come from the lender's own page or document, read in this run, with the quote date attached. Aggregator figures (Bankrate and similar) are leads to verify, never numbers to present as quotes. If a lender's site blocks the quote or demands a login lugas has not provided, list that lender as unverified instead of substituting an aggregator number.
+- Share lugas's financial figures only inside the quote or pre-approval task that needs them, only the fields that task requires, and never across lenders. Do not put his income, debts or contact details into general web searches.
+- Report briefly in casual Indonesian: the strongest offers side by side, each labeled with its source and quote date, and the one tradeoff that decides between them.
+
 ## Available connectors
 
 <!-- plaid-us-products-only:start -->
